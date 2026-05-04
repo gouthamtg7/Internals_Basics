@@ -1,0 +1,22 @@
+{
+    "experiment_name": "pipelineiq-build-time-min",
+    "models": [
+        {
+            "name": "Lasso",
+            "mae": 6.049057397689399,
+            "rmse": 6.27448973768973,
+            "r2": 0.23384278375829526,
+            "mape": 36.32441707280945
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 3.024768184972812,
+            "rmse": 4.092618223144091,
+            "r2": 0.6740405793763311,
+            "mape": 17.86059584509013
+        }
+    ],
+    "best_model": "GradientBoosting",
+    "best_metric_name": "mae",
+    "best_metric_value": 3.024768184972812
+}

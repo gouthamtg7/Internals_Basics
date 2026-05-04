@@ -1,0 +1,23 @@
+{
+    "total_predictions": 51,
+    "mean_prediction": 294.2254901960784,
+    "drift_detected": true,
+    "alerts": [
+        {
+            "feature": "test_count",
+            "train_mean": 545.4,
+            "live_mean": 776.7058823529412,
+            "shift": 231.30588235294124,
+            "threshold": 264.87,
+            "status": "OK"
+        },
+        {
+            "feature": "artifact_size_mb",
+            "train_mean": 248.52,
+            "live_mean": 394.5686274509804,
+            "shift": 146.04862745098038,
+            "threshold": 140.99,
+            "status": "ALERT"
+        }
+    ]
+}

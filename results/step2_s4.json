@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/status",
+  "predict_endpoint": "/infer",
+  "port": 8888,
+  "health_response": {
+    "status": "healthy",
+    "model_loaded": true
+  },
+  "test_input": {
+    "test_count": 643,
+    "artifact_size_mb": 242,
+    "parallel_jobs": 4,
+    "is_full_rebuild": 1
+  },
+  "prediction": 29.43797381203026
+}
